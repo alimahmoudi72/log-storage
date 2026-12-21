@@ -47,7 +47,7 @@ run the project:
 **1. Get the project from git:** You can get the project from GitHub using `clone` command.
 
 ```
-git clone 
+git clone https://github.com/alimahmoudi72/log-storage.git
 ```
 
 **2. Build all services:** You can build all services by running `mvn clean package` command in the root directory of project.
